@@ -1,0 +1,347 @@
+
+Código HTML Final Interactivos con Bases y Condiciones
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bases y Condiciones - Copa SHOKED Clausura 2026</title>
+    <style>
+        :root {
+            --primary-color: #0b4f6c;
+            --secondary-color: #198754;
+            --accent-color: #ffc107;
+            --dark-color: #212529;
+            --light-bg: #f8f9fa;
+            --border-radius: 10px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #e9ecef;
+            margin: 0;
+            padding: 12px;
+            color: var(--dark-color);
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .header p {
+            margin: 8px 0 0 0;
+            font-size: 14px;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .announcement {
+            background-color: #e8f4ea;
+            border-left: 5px solid var(--secondary-color);
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        .announcement h2 {
+            margin-top: 0;
+            color: var(--secondary-color);
+            font-size: 18px;
+        }
+
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 10px;
+        }
+
+        .badge {
+            background: var(--primary-color);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-size: 17px;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        /* Acordeón interactivo */
+        details {
+            background: var(--light-bg);
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            padding: 12px 15px;
+            transition: all 0.3s ease;
+        }
+
+        details[open] {
+            background: #ffffff;
+            border-color: var(--primary-color);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+        }
+
+        summary {
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            color: var(--dark-color);
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        details[open] summary::after {
+            content: "−";
+        }
+
+        details .answer {
+            margin-top: 12px;
+            padding-top: 10px;
+            border-top: 1px solid #eee;
+            font-size: 13.5px;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        details .answer ul {
+            padding-left: 20px;
+            margin: 8px 0;
+        }
+
+        .highlight-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        .btn-whatsapp {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 14px 0;
+            border-radius: 6px;
+            margin-top: 25px;
+            font-size: 15px;
+            box-sizing: border-box;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #21b857;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            color: #6c757d;
+            background: var(--light-bg);
+            border-top: 1px solid #dee2e6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Encabezado -->
+    <div class="header">
+        <h1>Copa SHOKED Clausura 2026</h1>
+        <p>Inauguración: 05 de Septiembre de 2026 | Parque Las Clavellinas</p>
+    </div>
+
+    <div class="content">
+        <!-- Convocatoria -->
+        <div class="announcement">
+            <h2>Convocatoria Oficial</h2>
+            <p>Estimados entrenadores, asistentes y delegados:</p>
+            <p>Se hace formal invitación para participar en la <strong>Copa SHOKED Clausura 2026</strong>[span_0](start_span)[span_0](end_span). Un espacio orientado al crecimiento técnico y la sana competencia[span_1](start_span)[span_1](end_span).</p>
+            
+            <strong>Categorías Convocadas:</strong>
+            <div class="badge-container">
+                <span class="badge">Sub-7</span>
+                <span class="badge">Sub-9</span>
+                <span class="badge">Sub-11</span>
+                <span class="badge">Sub-13</span>
+                <span class="badge">Sub-15</span>
+            </div>
+        </div>
+
+        <div class="section-title">Bases y Condiciones del Torneo</div>
+        <p style="font-size: 12px; color: #6c757d; margin-bottom: 15px;">Toca cualquier apartado para desplegar el contenido detallado:</p>
+
+        <!-- Art 1: Organización -->
+        <details>
+            <summary>Art. 1: Organización y Directiva del Torneo</summary>
+            <div class="answer">
+                <ul>
+                    <li><strong>Sede Oficial:</strong> Instalaciones del <em>Parque Las Clavellinas</em> (Sede SHOKED)[span_2](start_span)[span_2](end_span).</li>
+                    <li><strong>Directiva del Torneo:</strong> Conformada por el <strong>Lcdo. William Sánchez, Prof. Oscar Sánchez y Prof. Luis Rincones</strong>[span_3](start_span)[span_3](end_span). Encargados de la planificación, logística y resolución de conflictos de alta jerarquía (Autoridad final)[span_4](start_span)[span_4](end_span).</li>
+                    <li><strong>Comité de Árbitros:</strong> A cargo de <strong>Alexander Valenzuela</strong>, supervisado por la directiva[span_5](start_span)[span_5](end_span).</li>
+                    <li><strong>Delegados de Campo:</strong> Encargados de supervisar el orden, cumplimiento de horarios y logística del partido[span_6](start_span)[span_6](end_span).</li>
+                </ul>
+            </div>
+        </details>
+
+        <!-- Art 2: Inscripción y Costos -->
+        <details>
+            <summary>Art. 2: Inscripción, Requisitos y Costos</summary>
+            <div class="answer">
+                <ul>
+                    <li><strong>Documentación:</strong> Cédula, partida de nacimiento o pasaporte original[span_7](start_span)[span_7](end_span). Registro de atletas a través de la aplicación <strong>Copa Fácil</strong>[span_8](start_span)[span_8](end_span).</li>
+                    <li><strong>Declaración de Fe:</strong> Documento donde el club garantiza la veracidad de la edad, procedencia y fotos del atleta[span_9](start_span)[span_9](end_span).</li>
+                    <li><strong>Costo de Inscripción:</strong> $10 por atleta (a tasa Euro)[span_10](start_span)[span_10](end_span). <em>Límite de entrega: Antes de comenzar el torneo[span_11](start_span)[span_11](end_span).</em></li>
+                    <li><strong>Costo de Arbitraje:</strong> $10 por equipo por partido (a tasa Euro)[span_12](start_span)[span_12](end_span).</li>
+                </ul>
+            </div>
+        </details>
+
+        <!-- Art 3: Reglamento de Juego -->
+        <details>
+            <summary>Art. 3: Tiempo de Juego y Reglas Especiales</summary>
+            <div class="answer">
+                <strong>Duración de Partidos (5 min de descanso):</strong>
+                <ul>
+                    <li><strong>Sub-7:</strong> 15 minutos por tiempo[span_13](start_span)[span_13](end_span).</li>
+                    <li><strong>Sub-9:</strong> 18 minutos por tiempo[span_14](start_span)[span_14](end_span).</li>
+                    <li><strong>Sub-11 a Sub-15:</strong> 20 minutos por tiempo[span_15](start_span)[span_15](end_span).</li>
+                </ul>
+                <strong>Uniformidad:</strong> Camisetas numeradas, shorts, medias largas y <strong>espinilleras obligatorias</strong>[span_16](start_span)[span_16](end_span). Prohibido el uso de bermudas, zarcillos, cadenas o pulseras[span_17](start_span)[span_17](end_span).<br><br>
+                <strong>Tiempos de Espera (Forfeit):</strong> 15 minutos para el primer juego del día; 10 minutos para los siguientes[span_18](start_span)[span_18](end_span). Marcador administrativo 1-0 (no suma gol a la tabla)[span_19](start_span)[span_19](end_span).<br>
+
+                <div class="highlight-box">
+                    <strong>⚠️ Descanso Obligatorio del Atleta:</strong><br>
+                    Todo atleta debe cumplir <strong>12 horas consecutivas de descanso</strong> entre un partido y otro[span_20](start_span)[span_20](end_span). Queda prohibido jugar dos encuentros seguidos sin cumplir este intervalo[span_21](start_span)[span_21](end_span). La infracción generará pérdida de puntos por alineación indebida[span_22](start_span)[span_22](end_span).
+                </div>
+            </div>
+        </details>
+
+        <!-- Art 4: Sanciones y Disciplina -->
+        <details>
+            <summary>Art. 4: Tarjetas, Sanciones y Aranceles</summary>
+            <div class="answer">
+                <ul>
+                    <li><strong>3 Tarjetas Amarillas:</strong> 1 partido de suspensión[span_23](start_span)[span_23](end_span).</li>
+                    <li><strong>1 Tarjeta Roja:</strong> 1 partido de suspensión (sujeto a informe)[span_24](start_span)[span_24](end_span).</li>
+                    <li><strong>Conducta de la Tribuna:</strong> Cada club es responsable del comportamiento de sus padres, representantes y barra[span_25](start_span)[span_25](end_span). El mal comportamiento puede acarrear pérdida de puntos o expulsión del club[span_26](start_span)[span_26](end_span).</li>
+                </ul>
+                <strong>Aranceles por Sanciones:</strong>
+                <ul>
+                    <li><strong>Tarjeta Amarilla:</strong> $1 (Atletas) / $3 (Cuerpo Técnico)[span_27](start_span)[span_27](end_span).</li>
+                    <li><strong>Tarjeta Roja:</strong> $3 (Atletas) / $5 (Cuerpo Técnico)[span_28](start_span)[span_28](end_span).</li>
+                    <li><strong>Sanción Administrativa a D.T./Delegados:</strong> $10 a $20 por incumplimiento de normativas[span_29](start_span)[span_29](end_span).</li>
+                </ul>
+            </div>
+        </details>
+
+        <!-- Art 5 & 6: Estructura y Premiación -->
+        <details>
+            <summary>Art. 5 y 6: Formato del Torneo y Premiación</summary>
+            <div class="answer">
+                <strong>Formato de Competencia:</strong>
+                <ul>
+                    <li><strong>5 a 7 equipos:</strong> Todos contra todos (solo ida)[span_30](start_span)[span_30](end_span). Clasifican los 4 mejores a semifinales (1° vs 4° y 2° vs 3°)[span_31](start_span)[span_31](end_span).</li>
+                    <li><strong>8 equipos o más:</strong> 2 grupos (ida y vuelta)[span_32](start_span)[span_32](end_span). Clasifican los 2 primeros de cada grupo a semifinales cruzadas[span_33](start_span)[span_33](end_span).</li>
+                    <li><strong>Horarios de Juego:</strong> Lunes a viernes desde las 3:00 pm; Sábados y domingos desde las 9:00 am[span_34](start_span)[span_34](end_span).</li>
+                </ul>
+                <strong>Premios a Entregar:</strong>
+                <ul>
+                    <li><strong>Campeón:</strong> Copa + Medallas[span_35](start_span)[span_35](end_span).</li>
+                    <li><strong>Subcampeón:</strong> Medallas[span_36](start_span)[span_36](end_span).</li>
+                    <li><strong>Valla Menos Vencida:</strong> Reconocimiento especial[span_37](start_span)[span_37](end_span).</li>
+                    <li><strong>Goleador del Torneo:</strong> Trofeo "Bota de Oro SHOKED[span_38](start_span)"[span_38](end_span).</li>
+                </ul>
+            </div>
+        </details>
+
+        <!-- Art 7: Protestas -->
+        <details>
+            <summary>Art. 7: Reclamos y Protestas Formales</summary>
+            <div class="answer">
+                Todo reclamo o protesta deberá hacerse estrictamente de manera **escrita** y entregada formalmente a la Directiva dentro de los plazos reglamentarios[span_39](start_span)[span_39](end_span). No se atenderán quejas verbales en el campo de juego[span_40](start_span)[span_40](end_span).
+                <br><br>
+                <strong>Costo del trámite de protesta:</strong> $10[span_41](start_span)[span_41](end_span).
+            </div>
+        </details>
+
+        <!-- Botón a WhatsApp -->
+        <a href="https://wa.me/" class="btn-whatsapp" target="_blank">
+            📲 Confirmar Equipo o Hacer Consulta Directa
+        </a>
+    </div>
+
+    <!-- Pie de página -->
+    <div class="footer">
+        Copa SHOKED Clausura 2026 &copy; Todos los derechos reservados.<br>
+        <em>De la visión a la acción.</em>
+    </div>
+</div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
